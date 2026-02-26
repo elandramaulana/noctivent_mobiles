@@ -1,0 +1,21 @@
+{
+  "data": [
+    { "date": "Sun, 14/9/25", "hour": "19.00", "Tin": 28, "Hin": 75, "Tout": 26, "Hout": 80, "vent": "open" },
+    { "date": "Sun, 14/9/25", "hour": "20.00", "Tin": 27, "Hin": 76, "Tout": 25, "Hout": 82, "vent": "open" },
+    { "date": "Sun, 14/9/25", "hour": "21.00", "Tin": 26, "Hin": 78, "Tout": 24, "Hout": 83, "vent": "open" },
+    { "date": "Sun, 14/9/25", "hour": "22.00", "Tin": 26, "Hin": 80, "Tout": 25, "Hout": 84, "vent": "close" },
+    { "date": "Sun, 14/9/25", "hour": "23.00", "Tin": 26, "Hin": 81, "Tout": 26, "Hout": 85, "vent": "close" },
+    { "date": "Sun, 14/9/25", "hour": "00.00", "Tin": 26, "Hin": 82, "Tout": 25, "Hout": 84, "vent": "open" },
+    { "date": "Mon, 15/9/25", "hour": "01.00", "Tin": 26, "Hin": 81, "Tout": 24, "Hout": 83, "vent": "open" },
+    { "date": "Mon, 15/9/25", "hour": "02.00", "Tin": 25, "Hin": 81, "Tout": 24, "Hout": 82, "vent": "open" },
+    { "date": "Mon, 15/9/25", "hour": "03.00", "Tin": 25, "Hin": 80, "Tout": 23, "Hout": 81, "vent": "open" },
+    { "date": "Mon, 15/9/25", "hour": "04.00", "Tin": 24, "Hin": 79, "Tout": 23, "Hout": 80, "vent": "open" },
+    { "date": "Mon, 15/9/25", "hour": "05.00", "Tin": 24, "Hin": 78, "Tout": 22, "Hout": 79, "vent": "open" },
+    { "date": "Mon, 15/9/25", "hour": "06.00", "Tin": 24, "Hin": 77, "Tout": 22, "Hout": 78, "vent": "close" },
+    { "date": "Mon, 15/9/25", "hour": "07.00", "Tin": 25, "Hin": 76, "Tout": 23, "Hout": 77, "vent": "close" },
+    { "date": "Mon, 15/9/25", "hour": "08.00", "Tin": 26, "Hin": 75, "Tout": 24, "Hout": 76, "vent": "close" }
+  ]
+ 
+}
+
+

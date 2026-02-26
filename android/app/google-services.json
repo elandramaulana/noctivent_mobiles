@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "960652709724",
+    "firebase_url": "https://night-cooling-monitoring-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "night-cooling-monitoring",
+    "storage_bucket": "night-cooling-monitoring.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960652709724:android:454433e77ca837e588fb99",
+        "android_client_info": {
+          "package_name": "com.example.noctivent_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTIXmK-PXBbnjLL3b4Z4rAYCO_XkLUlwI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

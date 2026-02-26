@@ -1,0 +1,88 @@
+{
+  "nightCooling": {
+    "device1": {
+      "-OaqWo1HeOWNEGhVR2jT": {
+        "sensor1": {
+          "humidity": 69,
+          "temperature": 31
+        },
+        "sensor2": {
+          "humidity": 69.6,
+          "temperature": 30.9
+        },
+        "timestamp": "2025-10-06 06:39:00"
+      },
+      "-OaqX1_JHQ_ENeJnnDx1": {
+        "sensor1": {
+          "humidity": 69,
+          "temperature": 31
+        },
+        "sensor2": {
+          "humidity": 69.5,
+          "temperature": 30.9
+        },
+        "timestamp": "2025-10-06 06:40:00"
+      },
+      "-OaqXGF3CdFe-VpC3vOk": {
+        "sensor1": {
+          "humidity": 68.9,
+          "temperature": 30.9
+        },
+        "sensor2": {
+          "humidity": 69.4,
+          "temperature": 30.9
+        },
+        "timestamp": "2025-10-06 06:41:00"
+      }
+    },
+    "device2": {
+      "-OaqcD49g3U2E_fgVMS4": {
+        "dht22": {
+          "humidity": 67.6,
+          "temperature": 31.6
+        },
+        "encoder": {
+          "pulses": 8,
+          "shaftAngle": 1.58
+        },
+        "timestamp": "2025-10-06 06:39:00",
+        "zTriggered": false
+      },
+      "-OaqcRkPuNK0PNzmiUP2": {
+        "dht22": {
+          "humidity": 67.5,
+          "temperature": 31.6
+        },
+        "encoder": {
+          "pulses": 0,
+          "shaftAngle": 0.45
+        },
+        "timestamp": "2025-10-06 06:40:00",
+        "zTriggered": true
+      },
+      "-OaqcfN18Os6uUM6f2gD": {
+        "dht22": {
+          "humidity": 67.3,
+          "temperature": 31.6
+        },
+        "encoder": {
+          "pulses": 0,
+          "shaftAngle": 0
+        },
+        "timestamp": "2025-10-06 06:41:00",
+        "zTriggered": false
+      }
+    },
+    "control": {
+      "device2": {
+        "window": {
+          "targetAngle": 90,
+          "currentAngle": 0,
+          "lastCommand": "2025-10-06 06:42:15",
+          "lastUpdate": "2025-10-06 06:41:00",
+          "status": "pending"
+        }
+      }
+    }
+  }
+}
